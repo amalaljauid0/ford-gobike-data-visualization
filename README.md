@@ -5,6 +5,9 @@ Ford GoBike trip data from February 2019, containing 174,035 trips
 after cleaning, with 20 features including trip duration, user type, 
 gender, age, and time.
 
+Download the dataset from:
+https://www.kaggle.com/datasets/chirag02/ford-gobike-2019-feb-dataset
+
 ## Summary of Findings (Part I)
 1. Most trips are short (mean: 10.7 min), right-skewed distribution
 2. 91% Subscribers vs 9% Customers with different usage patterns
